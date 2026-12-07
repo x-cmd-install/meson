@@ -7,15 +7,6 @@
   status: newest
   maintainers:
     - volkerdi@slackware.com
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: meson
-  visiblename: meson
-  version: 1.11.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: slackwarearm_15_0
   subrepo: slackware
   binname: meson
@@ -34,6 +25,30 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
+- repo: conancenter
+  srcname: meson
+  visiblename: meson
+  version: 1.5.1
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: meson
+  visiblename: meson
+  version: 1.4.1
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: meson
+  visiblename: meson
+  version: 1.3.2
+  origversion: null
+  status: legacy
+- repo: conancenter
+  srcname: meson
+  visiblename: meson
+  version: 1.2.3
+  origversion: null
+  status: legacy
 - repo: conancenter
   srcname: meson
   visiblename: meson
@@ -58,19 +73,164 @@
   version: 0.61.2
   origversion: null
   status: legacy
-- repo: nix_stable_25_11
+- repo: conancenter
   srcname: meson
   visiblename: meson
-  version: 1.9.1
+  version: 0.59.3
+  origversion: null
+  status: legacy
+- repo: eurolinux_9
+  subrepo: powertools
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 0.63.3
+  origversion: 0.63.3-1.el9
+  status: outdated
+  summary: High productivity build system
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: gnuguix
+  srcname: meson
+  binname: meson
+  visiblename: meson
+  version: 1.9.0
   origversion: null
   status: outdated
-  summary: Open source, fast and friendly build system made in Python
+  summary: Build system designed to be fast and user-friendly
+- repo: haikuports_master
+  srcname: dev-build/meson
+  visiblename: dev-build/meson
+  version: 1.12.1
+  origversion: null
+  status: newest
+  categories:
+    - dev-build
+- repo: homebrew
+  srcname: meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: null
+  status: newest
+  summary: Fast and user friendly build system
+- repo: homebrew
+  srcname: meson
+  visiblename: meson
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Fast and user friendly build system
+- repo: kali_rolling
+  subrepo: main
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: 1.12.1-2
+  status: newest
   maintainers:
-    - hi@alyssa.is
+    - jussi.pakkanen@mailbox.org
+  categories:
+    - misc
+- repo: mx_25_testing
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 1.12.0
+  origversion: 1.12.0-2~mx25+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+  categories:
+    - devel
+- repo: openindiana
+  subrepo: hipster
+  srcname: meson
+  binname: library/python/meson-39
+  visiblename: meson
+  version: 1.7.2
+  origversion: null
+  status: outdated
+  summary: A high performance build system
+  categories:
+    - Development/Python
+- repo: openkylin_1_0
+  subrepo: yangtze/main
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 0.61.2
+  origversion: 0.61.2-ok2
+  status: outdated
+  maintainers:
+    - jpakkane@gmail.com
+  categories:
+    - devel
+- repo: openkylin_2_0
+  subrepo: nile/main
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 1.3.2
+  origversion: 1.3.2-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - devel
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 1.3.2
+  origversion: 1.3.2-ok2
+  status: outdated
+  maintainers:
+    - packaging@lists.openkylin.top
+  categories:
+    - devel
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 0.56.2
+  origversion: 0.56.2-1
+  status: outdated
+  maintainers:
+    - jpakkane@gmail.com
+  categories:
+    - devel
+- repo: xrepo
+  srcname: meson
+  visiblename: meson
+  version: 1.4.1
+  origversion: null
+  status: legacy
+  summary: Fast and user friendly build system.
   licenses:
     - Apache-2.0
-- repo: raspbian_stable
-  subrepo: main
+- repo: xrepo
+  srcname: meson
+  visiblename: meson
+  version: 1.4.2
+  origversion: null
+  status: legacy
+  summary: Fast and user friendly build system.
+  licenses:
+    - Apache-2.0
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: meson
   binnames:
     - meson
@@ -81,22 +241,53 @@
   maintainers:
     - jpakkane@gmail.com
   categories:
-    - misc
-- repo: conancenter
-  srcname: meson
+    - devel
+- repo: slackware_15_0
+  subrepo: slackware
+  binname: meson
   visiblename: meson
-  version: 1.6.0
+  version: 0.59.4
   origversion: null
   status: legacy
-- repo: kiss_main
-  subrepo: extra
-  srcname: meson
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware_15_0
+  subrepo: patches
+  binname: meson
+  visiblename: meson
+  version: 1.11.1
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware_current
+  subrepo: slackware
+  binname: meson
   visiblename: meson
   version: 1.12.1
   origversion: null
   status: newest
   maintainers:
-    - owen@owenrafferty.com
+    - volkerdi@slackware.com
+- repo: alpine_3_18
+  subrepo: main
+  srcname: meson
+  binname: meson-zsh-completion
+  visiblename: meson-zsh-completion
+  version: 1.1.0
+  origversion: 1.1.0-r1
+  status: outdated
+  summary: Zsh completions for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: conancenter
+  srcname: meson
+  visiblename: meson
+  version: 1.7.2
+  origversion: null
+  status: legacy
 - repo: adelie_current
   subrepo: user
   srcname: meson
@@ -174,15 +365,184 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: alpine_3_17
+- repo: alpine_3_18
+  subrepo: main
+  srcname: meson
+  binname: meson
+  visiblename: meson
+  version: 1.1.0
+  origversion: 1.1.0-r1
+  status: outdated
+  summary: Fast and user friendly build system
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: main
+  srcname: meson
+  binname: meson-bash-completion
+  visiblename: meson-bash-completion
+  version: 1.1.0
+  origversion: 1.1.0-r1
+  status: outdated
+  summary: Bash completions for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: main
+  srcname: meson
+  binname: meson-doc
+  visiblename: meson-doc
+  version: 1.1.0
+  origversion: 1.1.0-r1
+  status: outdated
+  summary: Fast and user friendly build system (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: main
+  srcname: meson
+  binname: meson-pyc
+  visiblename: meson-pyc
+  version: 1.1.0
+  origversion: 1.1.0-r1
+  status: outdated
+  summary: Precompiled Python bytecode for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_18
+  subrepo: main
+  srcname: meson
+  binname: meson-vim
+  visiblename: meson-vim
+  version: 1.1.0
+  origversion: 1.1.0-r1
+  status: outdated
+  summary: Fast and user friendly build system (vim support)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: main
+  srcname: meson
+  binname: meson
+  visiblename: meson
+  version: 1.3.0
+  origversion: 1.3.0-r0
+  status: outdated
+  summary: Fast and user friendly build system
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: main
+  srcname: meson
+  binname: meson-bash-completion
+  visiblename: meson-bash-completion
+  version: 1.3.0
+  origversion: 1.3.0-r0
+  status: outdated
+  summary: Bash completions for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: main
+  srcname: meson
+  binname: meson-doc
+  visiblename: meson-doc
+  version: 1.3.0
+  origversion: 1.3.0-r0
+  status: outdated
+  summary: Fast and user friendly build system (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: main
+  srcname: meson
+  binname: meson-pyc
+  visiblename: meson-pyc
+  version: 1.3.0
+  origversion: 1.3.0-r0
+  status: outdated
+  summary: Precompiled Python bytecode for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
+  subrepo: main
+  srcname: meson
+  binname: meson-vim
+  visiblename: meson-vim
+  version: 1.3.0
+  origversion: 1.3.0-r0
+  status: outdated
+  summary: Fast and user friendly build system (vim support)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_19
   subrepo: main
   srcname: meson
   binname: meson-zsh-completion
   visiblename: meson-zsh-completion
-  version: 0.64.0
-  origversion: 0.64.0-r0
+  version: 1.3.0
+  origversion: 1.3.0-r0
   status: outdated
   summary: Zsh completions for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: main
+  srcname: meson
+  binname: meson
+  visiblename: meson
+  version: 1.4.0
+  origversion: 1.4.0-r2
+  status: outdated
+  summary: Fast and user friendly build system
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: main
+  srcname: meson
+  binname: meson-bash-completion
+  visiblename: meson-bash-completion
+  version: 1.4.0
+  origversion: 1.4.0-r2
+  status: outdated
+  summary: Bash completions for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: main
+  srcname: meson
+  binname: meson-doc
+  visiblename: meson-doc
+  version: 1.4.0
+  origversion: 1.4.0-r2
+  status: outdated
+  summary: Fast and user friendly build system (documentation)
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
@@ -190,262 +550,9 @@
 - repo: conancenter
   srcname: meson
   visiblename: meson
-  version: 1.5.1
+  version: 1.6.0
   origversion: null
   status: legacy
-- repo: alpine_3_17
-  subrepo: main
-  srcname: meson
-  binname: meson-vim
-  visiblename: meson-vim
-  version: 0.64.0
-  origversion: 0.64.0-r0
-  status: outdated
-  summary: Fast and user friendly build system (vim support)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: main
-  srcname: meson
-  binname: meson-doc
-  visiblename: meson-doc
-  version: 0.64.0
-  origversion: 0.64.0-r0
-  status: outdated
-  summary: Fast and user friendly build system (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: main
-  srcname: meson
-  binname: meson
-  visiblename: meson
-  version: 0.64.0
-  origversion: 0.64.0-r0
-  status: outdated
-  summary: Fast and user friendly build system
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_17
-  subrepo: main
-  srcname: meson
-  binname: meson-bash-completion
-  visiblename: meson-bash-completion
-  version: 0.64.0
-  origversion: 0.64.0-r0
-  status: outdated
-  summary: Bash completions for meson
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: main
-  srcname: meson
-  binname: meson
-  visiblename: meson
-  version: 1.1.0
-  origversion: 1.1.0-r1
-  status: outdated
-  summary: Fast and user friendly build system
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: main
-  srcname: meson
-  binname: meson-bash-completion
-  visiblename: meson-bash-completion
-  version: 1.1.0
-  origversion: 1.1.0-r1
-  status: outdated
-  summary: Bash completions for meson
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: main
-  srcname: meson
-  binname: meson-doc
-  visiblename: meson-doc
-  version: 1.1.0
-  origversion: 1.1.0-r1
-  status: outdated
-  summary: Fast and user friendly build system (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: main
-  srcname: meson
-  binname: meson-pyc
-  visiblename: meson-pyc
-  version: 1.1.0
-  origversion: 1.1.0-r1
-  status: outdated
-  summary: Precompiled Python bytecode for meson
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: main
-  srcname: meson
-  binname: meson-vim
-  visiblename: meson-vim
-  version: 1.1.0
-  origversion: 1.1.0-r1
-  status: outdated
-  summary: Fast and user friendly build system (vim support)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: main
-  srcname: meson
-  binname: meson-zsh-completion
-  visiblename: meson-zsh-completion
-  version: 1.1.0
-  origversion: 1.1.0-r1
-  status: outdated
-  summary: Zsh completions for meson
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: main
-  srcname: meson
-  binname: meson
-  visiblename: meson
-  version: 1.3.0
-  origversion: 1.3.0-r0
-  status: outdated
-  summary: Fast and user friendly build system
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: main
-  srcname: meson
-  binname: meson-bash-completion
-  visiblename: meson-bash-completion
-  version: 1.3.0
-  origversion: 1.3.0-r0
-  status: outdated
-  summary: Bash completions for meson
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: conancenter
-  srcname: meson
-  visiblename: meson
-  version: 1.4.1
-  origversion: null
-  status: legacy
-- repo: alpine_3_19
-  subrepo: main
-  srcname: meson
-  binname: meson-doc
-  visiblename: meson-doc
-  version: 1.3.0
-  origversion: 1.3.0-r0
-  status: outdated
-  summary: Fast and user friendly build system (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: main
-  srcname: meson
-  binname: meson-pyc
-  visiblename: meson-pyc
-  version: 1.3.0
-  origversion: 1.3.0-r0
-  status: outdated
-  summary: Precompiled Python bytecode for meson
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: main
-  srcname: meson
-  binname: meson-vim
-  visiblename: meson-vim
-  version: 1.3.0
-  origversion: 1.3.0-r0
-  status: outdated
-  summary: Fast and user friendly build system (vim support)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: main
-  srcname: meson
-  binname: meson-zsh-completion
-  visiblename: meson-zsh-completion
-  version: 1.3.0
-  origversion: 1.3.0-r0
-  status: outdated
-  summary: Zsh completions for meson
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: main
-  srcname: meson
-  binname: meson
-  visiblename: meson
-  version: 1.4.0
-  origversion: 1.4.0-r2
-  status: outdated
-  summary: Fast and user friendly build system
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: main
-  srcname: meson
-  binname: meson-bash-completion
-  visiblename: meson-bash-completion
-  version: 1.4.0
-  origversion: 1.4.0-r2
-  status: outdated
-  summary: Bash completions for meson
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: main
-  srcname: meson
-  binname: meson-doc
-  visiblename: meson-doc
-  version: 1.4.0
-  origversion: 1.4.0-r2
-  status: outdated
-  summary: Fast and user friendly build system (documentation)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_20
   subrepo: main
   srcname: meson
@@ -494,6 +601,19 @@
   origversion: 1.4.0-r2
   status: outdated
   summary: Zsh completions for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: main
+  srcname: meson
+  binname: abuild-meson
+  visiblename: abuild-meson
+  version: 1.6.1
+  origversion: 1.6.1-r0
+  status: outdated
+  summary: Fast and user friendly build system (abuild wrapper)
   maintainers:
     - fcolista@alpinelinux.org
   licenses:
@@ -589,43 +709,27 @@
     - fcolista@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: meson
-  binname: abuild-meson
-  visiblename: abuild-meson
-  version: 1.6.1
-  origversion: 1.6.1-r0
-  status: outdated
-  summary: Fast and user friendly build system (abuild wrapper)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: meson
-  binname: abuild-meson
-  visiblename: abuild-meson
-  version: 1.8.1
-  origversion: 1.8.1-r0
-  status: outdated
-  summary: Fast and user friendly build system (abuild wrapper)
-  maintainers:
-    - fcolista@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: openindiana
-  subrepo: hipster
-  srcname: meson
-  binname: developer/build/meson
-  visiblename: meson
-  version: 1.7.2
+- repo: gnuguix
+  srcname: python-meson
+  binname: python-meson
+  visiblename: python-meson
+  version: 0.19.0
   origversion: null
   status: outdated
-  summary: A high performance build system
-  categories:
-    - Development/Distribution Tools
+  summary: Meson Python build backend (PEP 517)
+- repo: alpine_3_22
+  subrepo: main
+  srcname: meson
+  binname: abuild-meson
+  visiblename: abuild-meson
+  version: 1.8.1
+  origversion: 1.8.1-r0
+  status: outdated
+  summary: Fast and user friendly build system (abuild wrapper)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_22
   subrepo: main
   srcname: meson
@@ -920,6 +1024,110 @@
   version: 1.11.1
   origversion: 1.11.1-r0
   status: outdated
+  summary: Zsh completions for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: meson
+  binname: abuild-meson
+  visiblename: abuild-meson
+  version: 1.12.1
+  origversion: 1.12.1-r0
+  status: newest
+  summary: Fast and user friendly build system (abuild wrapper)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: meson
+  binname: meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: 1.12.1-r0
+  status: newest
+  summary: Fast and user friendly build system
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: meson
+  binname: meson-bash-completion
+  visiblename: meson-bash-completion
+  version: 1.12.1
+  origversion: 1.12.1-r0
+  status: newest
+  summary: Bash completions for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: meson
+  binname: meson-doc
+  visiblename: meson-doc
+  version: 1.12.1
+  origversion: 1.12.1-r0
+  status: newest
+  summary: Fast and user friendly build system (documentation)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: meson
+  binname: meson-polkit
+  visiblename: meson-polkit
+  version: 1.12.1
+  origversion: 1.12.1-r0
+  status: newest
+  summary: Fast and user friendly build system (polkit config)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: meson
+  binname: meson-pyc
+  visiblename: meson-pyc
+  version: 1.12.1
+  origversion: 1.12.1-r0
+  status: newest
+  summary: Precompiled Python bytecode for meson
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: meson
+  binname: meson-vim
+  visiblename: meson-vim
+  version: 1.12.1
+  origversion: 1.12.1-r0
+  status: newest
+  summary: Fast and user friendly build system (vim support)
+  maintainers:
+    - fcolista@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: meson
+  binname: meson-zsh-completion
+  visiblename: meson-zsh-completion
+  version: 1.12.1
+  origversion: 1.12.1-r0
+  status: newest
   summary: Zsh completions for meson
   maintainers:
     - fcolista@alpinelinux.org
@@ -1121,12 +1329,6 @@
   maintainers:
     - jpakkane@gmail.com
     - mjt@tls.msk.ru
-- repo: conancenter
-  srcname: meson
-  visiblename: meson
-  version: 1.3.2
-  origversion: null
-  status: legacy
 - repo: apertis_v2025
   subrepo: v2025/development
   srcname: meson
@@ -1329,12 +1531,6 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: conancenter
-  srcname: meson
-  visiblename: meson
-  version: 1.2.3
-  origversion: null
-  status: legacy
 - repo: centos_stream_10
   subrepo: CRB
   srcname: meson
@@ -1472,9 +1668,15 @@
 - repo: conancenter
   srcname: meson
   visiblename: meson
+  version: 1.12.1
+  origversion: null
+  status: newest
+- repo: conancenter
+  srcname: meson
+  visiblename: meson
   version: 1.10.2
   origversion: null
-  status: outdated
+  status: legacy
 - repo: conancenter
   srcname: meson
   visiblename: meson
@@ -1485,18 +1687,6 @@
   srcname: meson
   visiblename: meson
   version: 1.8.2
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: meson
-  visiblename: meson
-  version: 1.7.2
-  origversion: null
-  status: legacy
-- repo: conancenter
-  srcname: meson
-  visiblename: meson
-  version: 0.59.3
   origversion: null
   status: legacy
 - repo: crux_37
@@ -1611,19 +1801,6 @@
     - jussi.pakkanen@mailbox.org
   categories:
     - misc
-- repo: debian_experimental
-  subrepo: experimental/main
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.13.0~rc1
-  origversion: 1.13.0~rc1-1
-  status: devel
-  maintainers:
-    - jussi.pakkanen@mailbox.org
-  categories:
-    - misc
 - repo: deepin_23
   subrepo: main
   srcname: meson
@@ -1681,20 +1858,6 @@
   version: 0.54.1
   origversion: 0.54.1-7
   status: outdated
-- repo: openeuler_25_03
-  srcname: meson
-  binnames:
-    - meson
-    - meson-help
-  visiblename: meson
-  version: 1.6.1
-  origversion: 1.6.1-1.oe2503
-  status: outdated
-  summary: An open source high quality build system
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: epel_7
   srcname: meson
   visiblename: meson
@@ -1744,20 +1907,6 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: eurolinux_9
-  subrepo: powertools
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 0.63.3
-  origversion: 0.63.3-1.el9
-  status: outdated
-  summary: High productivity build system
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
 - repo: exherbo
   subrepo: arbor
   srcname: sys-devel/meson
@@ -1794,34 +1943,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - sys-devel
-- repo: fedora_39
-  subrepo: release
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.2.1
-  origversion: 1.2.1-1.fc39
-  status: legacy
-  summary: High productivity build system
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.3.2
-  origversion: 1.3.2-1.fc39
-  status: outdated
-  summary: High productivity build system
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: meson
@@ -1879,6 +2000,20 @@
   categories:
     - Unspecified
 - repo: fedora_42
+  subrepo: release
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 1.7.0
+  origversion: 1.7.0-1.fc42
+  status: legacy
+  summary: High productivity build system
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
   subrepo: updates
   srcname: meson
   binnames:
@@ -1892,28 +2027,15 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: raspbian_testing
-  subrepo: main
+- repo: fedora_43
+  subrepo: updates
   srcname: meson
   binnames:
     - meson
   visiblename: meson
-  version: 1.12.1
-  origversion: 1.12.1-2
-  status: newest
-  maintainers:
-    - jussi.pakkanen@mailbox.org
-  categories:
-    - misc
-- repo: fedora_42
-  subrepo: release
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.7.0
-  origversion: 1.7.0-1.fc42
-  status: legacy
+  version: 1.8.5
+  origversion: 1.8.5-3.fc43
+  status: outdated
   summary: High productivity build system
   licenses:
     - Apache-2.0
@@ -1933,14 +2055,14 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: fedora_43
+- repo: fedora_44
   subrepo: updates
   srcname: meson
   binnames:
     - meson
   visiblename: meson
-  version: 1.8.5
-  origversion: 1.8.5-3.fc43
+  version: 1.11.2
+  origversion: 1.11.2-2.fc44
   status: outdated
   summary: High productivity build system
   licenses:
@@ -1961,20 +2083,15 @@
     - Apache-2.0
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: updates
-  srcname: meson
-  binnames:
-    - meson
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: meson
   visiblename: meson
-  version: 1.11.2
-  origversion: 1.11.2-1.fc44
-  status: outdated
-  summary: High productivity build system
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
+  version: 0.59.4
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
 - repo: fedora_45
   subrepo: release
   srcname: meson
@@ -2063,6 +2180,20 @@
 - repo: gentoo
   srcname: dev-build/meson
   visiblename: dev-build/meson
+  version: 1.13.0_rc2
+  origversion: null
+  status: devel
+  summary: Open source build system
+  maintainers:
+    - base-system@gentoo.org
+    - eschwartz@gentoo.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - dev-build
+- repo: gentoo
+  srcname: dev-build/meson
+  visiblename: dev-build/meson
   version: 1.11.2
   origversion: null
   status: legacy
@@ -2074,19 +2205,6 @@
     - Apache-2.0
   categories:
     - dev-build
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: outdated
-  maintainers:
-    - jpakkane@gmail.com
-  categories:
-    - devel
 - repo: gentoo
   srcname: dev-build/meson
   visiblename: dev-build/meson
@@ -2101,6 +2219,16 @@
     - Apache-2.0
   categories:
     - dev-build
+- repo: msys2_clang64
+  srcname: mingw-w64-meson
+  binname: mingw-w64-clang-x86_64-meson
+  visiblename: mingw-w64-clang-x86_64-meson
+  version: 1.12.1
+  origversion: 1.12.1-3
+  status: newest
+  summary: High-productivity build system (mingw-w64)
+  licenses:
+    - spdx:Apache-2.0
 - repo: gentoo
   srcname: dev-build/meson
   visiblename: dev-build/meson
@@ -2143,57 +2271,6 @@
     - Apache-2.0
   categories:
     - dev-build
-- repo: gnuguix
-  srcname: python-meson
-  binname: python-meson
-  visiblename: python-meson
-  version: 0.19.0
-  origversion: null
-  status: outdated
-  summary: Meson Python build backend (PEP 517)
-- repo: gnuguix
-  srcname: meson
-  binname: meson
-  visiblename: meson
-  version: 1.9.0
-  origversion: null
-  status: outdated
-  summary: Build system designed to be fast and user-friendly
-- repo: haikuports_master
-  srcname: dev-build/meson
-  visiblename: dev-build/meson
-  version: 1.12.1
-  origversion: null
-  status: newest
-  categories:
-    - dev-build
-- repo: homebrew
-  srcname: meson
-  visiblename: meson
-  version: 1.12.1
-  origversion: null
-  status: newest
-  summary: Fast and user friendly build system
-- repo: homebrew
-  srcname: meson
-  visiblename: meson
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Fast and user friendly build system
-- repo: kali_rolling
-  subrepo: main
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.12.1
-  origversion: 1.12.1-2
-  status: newest
-  maintainers:
-    - jussi.pakkanen@mailbox.org
-  categories:
-    - misc
 - repo: kaos
   subrepo: main
   srcname: meson
@@ -2207,6 +2284,15 @@
     - demm@kaosx.us
   licenses:
     - GPL
+- repo: kiss_main
+  subrepo: extra
+  srcname: meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: null
+  status: newest
+  maintainers:
+    - owen@owenrafferty.com
 - repo: liguros_stable
   srcname: dev-build/meson
   visiblename: dev-build/meson
@@ -2221,6 +2307,20 @@
     - Apache-2.0
   categories:
     - dev-build
+- repo: openeuler_24_03_lts_sp1
+  srcname: meson
+  binnames:
+    - meson
+    - meson-help
+  visiblename: meson
+  version: 1.3.1
+  origversion: 1.3.1-1.oe2403sp1
+  status: outdated
+  summary: An open source high quality build system
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
 - repo: liguros_stable
   srcname: dev-build/meson
   visiblename: dev-build/meson
@@ -2333,20 +2433,6 @@
     - Apache-2.0
   categories:
     - dev-build
-- repo: mageia_cauldron
-  subrepo: core/release
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.12.1
-  origversion: 1.12.1-1.mga11
-  status: newest
-  summary: High productivity build system
-  licenses:
-    - ASL 2.0
-  categories:
-    - System/Packaging
 - repo: liguros_stable
   srcname: dev-build/meson
   visiblename: dev-build/meson
@@ -2462,6 +2548,20 @@
 - repo: liguros_develop
   srcname: dev-build/meson
   visiblename: dev-build/meson
+  version: 1.13.0_rc2
+  origversion: null
+  status: devel
+  summary: Open source build system
+  maintainers:
+    - base-system@gentoo.org
+    - eschwartz@gentoo.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - dev-build
+- repo: liguros_develop
+  srcname: dev-build/meson
+  visiblename: dev-build/meson
   version: 1.12.0
   origversion: null
   status: legacy
@@ -2473,39 +2573,6 @@
     - Apache-2.0
   categories:
     - dev-build
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: meson
-  binname: meson
-  visiblename: meson
-  version: 1.12.1
-  origversion: 1.12.1-2
-  status: newest
-  summary: High productivity build system
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: meson
-  binname: meson
-  visiblename: meson
-  version: 1.12.1
-  origversion: 1.12.1-2
-  status: newest
-  summary: High productivity build system
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: meson
-  visiblename: meson
-  version: 1.7.2
-  origversion: null
-  status: outdated
-  summary: Open source, fast and friendly build system made in Python
-  maintainers:
-    - hi@alyssa.is
-  licenses:
-    - Apache-2.0
 - repo: macports
   srcname: devel/meson
   binname: meson
@@ -2520,6 +2587,18 @@
     - reneeotten@github
   licenses:
     - Apache-2
+  categories:
+    - devel
+- repo: pkgsrc_current
+  srcname: devel/meson
+  binname: meson
+  visiblename: devel/meson
+  version: 1.12.1
+  origversion: 1.12.1nb1
+  status: newest
+  summary: Open source build system meant to be fast and user friendly
+  maintainers:
+    - pkgsrc-users@netbsd.org
   categories:
     - devel
 - repo: macports
@@ -2572,22 +2651,6 @@
     - python
 - repo: macports
   srcname: python/py-meson
-  binname: py312-meson
-  visiblename: py312-meson
-  version: 1.12.1
-  origversion: null
-  status: newest
-  summary: Meson - A high productivity build system
-  maintainers:
-    - soapza@github
-    - reneeotten@macports
-    - reneeotten@github
-  licenses:
-    - Apache-2
-  categories:
-    - python
-- repo: macports
-  srcname: python/py-meson
   binname: py313-meson
   visiblename: py313-meson
   version: 1.12.1
@@ -2606,6 +2669,22 @@
   srcname: python/py-meson
   binname: py314-meson
   visiblename: py314-meson
+  version: 1.12.1
+  origversion: null
+  status: newest
+  summary: Meson - A high productivity build system
+  maintainers:
+    - soapza@github
+    - reneeotten@macports
+    - reneeotten@github
+  licenses:
+    - Apache-2
+  categories:
+    - python
+- repo: macports
+  srcname: python/py-meson
+  binname: py312-meson
+  visiblename: py312-meson
   version: 1.12.1
   origversion: null
   status: newest
@@ -2648,6 +2727,42 @@
     - ASL 2.0
   categories:
     - System/Packaging
+- repo: mageia_cauldron
+  subrepo: core/release
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: 1.12.1-1.mga11
+  status: newest
+  summary: High productivity build system
+  licenses:
+    - ASL 2.0
+  categories:
+    - System/Packaging
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: meson
+  binname: meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: 1.12.1-2
+  status: newest
+  summary: High productivity build system
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: meson
+  binname: meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: 1.12.1-2
+  status: newest
+  summary: High productivity build system
+  licenses:
+    - Apache-2.0
 - repo: manjaro_unstable
   subrepo: extra
   srcname: meson
@@ -2659,25 +2774,6 @@
   summary: High productivity build system
   licenses:
     - Apache-2.0
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: meson
-  visiblename: meson
-  version: 0.59.4
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-- repo: msys2_clang64
-  srcname: mingw-w64-meson
-  binname: mingw-w64-clang-x86_64-meson
-  visiblename: mingw-w64-clang-x86_64-meson
-  version: 1.12.1
-  origversion: 1.12.1-3
-  status: newest
-  summary: High-productivity build system (mingw-w64)
-  licenses:
-    - spdx:Apache-2.0
 - repo: msys2_clangarm64
   srcname: mingw-w64-meson
   binname: mingw-w64-clang-aarch64-meson
@@ -2694,7 +2790,7 @@
   binname: mingw-w64-x86_64-meson
   visiblename: mingw-w64-x86_64-meson
   version: 1.12.1
-  origversion: 1.12.1-2
+  origversion: 1.12.1-3
   status: newest
   summary: High-productivity build system (mingw-w64)
   licenses:
@@ -2705,7 +2801,7 @@
   binname: mingw-w64-i686-meson
   visiblename: mingw-w64-i686-meson
   version: 1.12.1
-  origversion: 1.12.1-2
+  origversion: 1.12.1-3
   status: newest
   summary: High-productivity build system (mingw-w64)
   licenses:
@@ -2716,7 +2812,7 @@
   binname: meson
   visiblename: meson
   version: 1.12.1
-  origversion: 1.12.1-2
+  origversion: 1.12.1-3
   status: newest
   summary: High-productivity build system
   licenses:
@@ -2768,18 +2864,6 @@
     - stevep@mxlinux.org
   categories:
     - devel
-- repo: mx_25_testing
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.12.0
-  origversion: 1.12.0-2~mx25+1
-  status: outdated
-  maintainers:
-    - stevep@mxlinux.org
-  categories:
-    - devel
 - repo: nix_stable_24_05
   srcname: meson
   visiblename: meson
@@ -2803,10 +2887,10 @@
     - hi@alyssa.is
   licenses:
     - Apache-2.0
-- repo: nix_stable_26_05
-  srcname: python314Packages.meson
+- repo: nix_stable_25_05
+  srcname: meson
   visiblename: meson
-  version: 1.10.2
+  version: 1.7.2
   origversion: null
   status: outdated
   summary: Open source, fast and friendly build system made in Python
@@ -2814,26 +2898,10 @@
     - hi@alyssa.is
   licenses:
     - Apache-2.0
-  categories:
-    - python314Packages
-- repo: openeuler_24_09
-  srcname: meson
-  binnames:
-    - meson
-    - meson-help
-  visiblename: meson
-  version: 1.3.1
-  origversion: 1.3.1-1.oe2409
-  status: outdated
-  summary: An open source high quality build system
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-- repo: nix_stable_26_05
+- repo: nix_stable_25_11
   srcname: meson
   visiblename: meson
-  version: 1.10.2
+  version: 1.9.1
   origversion: null
   status: outdated
   summary: Open source, fast and friendly build system made in Python
@@ -2847,6 +2915,86 @@
   version: 1.10.2
   origversion: null
   status: outdated
+  summary: Open source, fast and friendly build system made in Python
+  maintainers:
+    - hi@alyssa.is
+  licenses:
+    - Apache-2.0
+  categories:
+    - python313Packages
+- repo: nix_stable_26_05
+  srcname: python314Packages.meson
+  visiblename: meson
+  version: 1.10.2
+  origversion: null
+  status: outdated
+  summary: Open source, fast and friendly build system made in Python
+  maintainers:
+    - hi@alyssa.is
+  licenses:
+    - Apache-2.0
+  categories:
+    - python314Packages
+- repo: pld
+  srcname: meson
+  visiblename: meson
+  version: 1.10.2
+  origversion: 1.10.2-1
+  status: outdated
+- repo: nix_stable_26_05
+  srcname: meson
+  visiblename: meson
+  version: 1.10.2
+  origversion: null
+  status: outdated
+  summary: Open source, fast and friendly build system made in Python
+  maintainers:
+    - hi@alyssa.is
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: null
+  status: newest
+  summary: Open source, fast and friendly build system made in Python
+  maintainers:
+    - hi@alyssa.is
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: python314Packages.meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: null
+  status: newest
+  summary: Open source, fast and friendly build system made in Python
+  maintainers:
+    - hi@alyssa.is
+  licenses:
+    - Apache-2.0
+  categories:
+    - python314Packages
+- repo: nix_stable_26_11
+  srcname: python313Packages.meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: null
+  status: newest
+  summary: Open source, fast and friendly build system made in Python
+  maintainers:
+    - hi@alyssa.is
+  licenses:
+    - Apache-2.0
+  categories:
+    - python313Packages
+- repo: nix_unstable
+  srcname: python313Packages.meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: null
+  status: newest
   summary: Open source, fast and friendly build system made in Python
   maintainers:
     - hi@alyssa.is
@@ -2878,19 +3026,6 @@
     - hi@alyssa.is
   licenses:
     - Apache-2.0
-- repo: nix_unstable
-  srcname: python313Packages.meson
-  visiblename: meson
-  version: 1.12.1
-  origversion: null
-  status: newest
-  summary: Open source, fast and friendly build system made in Python
-  maintainers:
-    - hi@alyssa.is
-  licenses:
-    - Apache-2.0
-  categories:
-    - python313Packages
 - repo: openbsd
   srcname: devel/meson
   binname: meson
@@ -2919,20 +3054,6 @@
   visiblename: meson
   version: 0.54.3
   origversion: 0.54.3-2.oe2003sp4
-  status: outdated
-  summary: An open source high quality build system
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-- repo: openeuler_22_03_lts_sp1
-  srcname: meson
-  binnames:
-    - meson
-    - meson-help
-  visiblename: meson
-  version: 0.59.4
-  origversion: 0.59.4-2.oe2203sp1
   status: outdated
   summary: An open source high quality build system
   licenses:
@@ -2981,20 +3102,45 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: openeuler_24_03_lts_sp1
+- repo: openeuler_24_09
   srcname: meson
   binnames:
     - meson
     - meson-help
   visiblename: meson
   version: 1.3.1
-  origversion: 1.3.1-1.oe2403sp1
+  origversion: 1.3.1-1.oe2409
   status: outdated
   summary: An open source high quality build system
   licenses:
     - ASL 2.0
   categories:
     - Unspecified
+- repo: openeuler_25_03
+  srcname: meson
+  binnames:
+    - meson
+    - meson-help
+  visiblename: meson
+  version: 1.6.1
+  origversion: 1.6.1-1.oe2503
+  status: outdated
+  summary: An open source high quality build system
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: openindiana
+  subrepo: hipster
+  srcname: meson
+  binname: developer/build/meson
+  visiblename: meson
+  version: 1.7.2
+  origversion: null
+  status: outdated
+  summary: A high performance build system
+  categories:
+    - Development/Distribution Tools
 - repo: openindiana
   subrepo: hipster
   srcname: meson
@@ -3017,56 +3163,6 @@
   summary: A high performance build system
   categories:
     - Development/Python
-- repo: openindiana
-  subrepo: hipster
-  srcname: meson
-  binname: library/python/meson-39
-  visiblename: meson
-  version: 1.7.2
-  origversion: null
-  status: outdated
-  summary: A high performance build system
-  categories:
-    - Development/Python
-- repo: openkylin_1_0
-  subrepo: yangtze/main
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 0.61.2
-  origversion: 0.61.2-ok2
-  status: outdated
-  maintainers:
-    - jpakkane@gmail.com
-  categories:
-    - devel
-- repo: openkylin_2_0
-  subrepo: nile/main
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.3.2
-  origversion: 1.3.2-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - devel
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 1.3.2
-  origversion: 1.3.2-ok2
-  status: outdated
-  maintainers:
-    - packaging@lists.openkylin.top
-  categories:
-    - devel
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: meson
@@ -3173,6 +3269,15 @@
     - MIT
   categories:
     - Development/Python
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: meson
+  visiblename: meson
+  version: 1.11.1
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: meson
@@ -3285,23 +3390,12 @@
   srcname: meson-git
   binname: meson-git
   visiblename: meson-git
-  version: 8f62bd38
-  origversion: 8f62bd38-1
+  version: f44bd7ea
+  origversion: f44bd7ea-1
   status: rolling
   summary: SCons-like build system that use python as a front-end language and Ninja as a building backend with debian-meson forked from arch-meson
   maintainers:
     - xdavius@github.com
-- repo: parabola
-  subrepo: extra
-  srcname: meson
-  binname: meson
-  visiblename: meson
-  version: 1.12.1
-  origversion: 1.12.1-2
-  status: newest
-  summary: High productivity build system
-  licenses:
-    - Apache-2.0
 - repo: pardus_21
   subrepo: main
   srcname: meson
@@ -3388,50 +3482,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pkgsrc_current
-  srcname: devel/meson
-  binname: meson
-  visiblename: devel/meson
-  version: 1.12.1
-  origversion: 1.12.1nb1
-  status: newest
-  summary: Open source build system meant to be fast and user friendly
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: pld
-  srcname: meson
-  visiblename: meson
-  version: 1.10.2
-  origversion: 1.10.2-1
-  status: outdated
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 0.49.2
-  origversion: 0.49.2-1
-  status: outdated
-  maintainers:
-    - jpakkane@gmail.com
-  categories:
-    - devel
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: meson
-  binnames:
-    - meson
-  visiblename: meson
-  version: 0.56.2
-  origversion: 0.56.2-1
-  status: outdated
-  maintainers:
-    - jpakkane@gmail.com
-  categories:
-    - devel
 - repo: pypi
   srcname: meson
   binname: meson
@@ -3448,6 +3498,16 @@
   visiblename: meson
   version: 1.13.0rc1
   origversion: null
+  status: legacy
+  summary: A high performance build system
+  maintainers:
+    - jpakkane@gmail.com
+- repo: pypi
+  srcname: meson
+  binname: meson
+  visiblename: meson
+  version: 1.13.0rc2
+  origversion: null
   status: devel
   summary: A high performance build system
   maintainers:
@@ -3463,6 +3523,32 @@
   status: outdated
   maintainers:
     - jpakkane@gmail.com
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  maintainers:
+    - jpakkane@gmail.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: meson
+  binnames:
+    - meson
+  visiblename: meson
+  version: 1.12.1
+  origversion: 1.12.1-2
+  status: newest
+  maintainers:
+    - jussi.pakkanen@mailbox.org
   categories:
     - misc
 - repo: ravenports
@@ -3589,33 +3675,34 @@
     - uglyside@yandex.ru
   licenses:
     - Apache-2.0
-- repo: slackware_15_0
-  subrepo: slackware
+- repo: slitaz_i486
+  srcname: meson
   binname: meson
   visiblename: meson
-  version: 0.59.4
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware_15_0
-  subrepo: patches
-  binname: meson
-  visiblename: meson
-  version: 1.11.1
+  version: 0.62.2
   origversion: null
   status: outdated
+  summary: The Meson Build System.
   maintainers:
-    - volkerdi@slackware.com
-- repo: slackware_current
-  subrepo: slackware
+    - pascal.bellard@slitaz.org
+  licenses:
+    - Apache
+  categories:
+    - development
+- repo: slitaz_x86_64
+  srcname: meson
   binname: meson
   visiblename: meson
-  version: 1.12.1
+  version: 0.62.2
   origversion: null
-  status: newest
+  status: outdated
+  summary: The Meson Build System.
   maintainers:
-    - volkerdi@slackware.com
+    - pascal.bellard@slitaz.org
+  licenses:
+    - Apache
+  categories:
+    - development
 - repo: solus
   srcname: meson
   binname: meson
@@ -4037,24 +4124,6 @@
   srcname: meson
   visiblename: meson
   version: 1.4.0
-  origversion: null
-  status: legacy
-  summary: Fast and user friendly build system.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: meson
-  visiblename: meson
-  version: 1.4.1
-  origversion: null
-  status: legacy
-  summary: Fast and user friendly build system.
-  licenses:
-    - Apache-2.0
-- repo: xrepo
-  srcname: meson
-  visiblename: meson
-  version: 1.4.2
   origversion: null
   status: legacy
   summary: Fast and user friendly build system.
