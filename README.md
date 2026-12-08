@@ -14,11 +14,11 @@ x install meson
 
 ## Code insight
 
-Total: **155,203** lines of code across **3702** files in the top 5 languages.
+Total: **155,206** lines of code across **3702** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 104,555 | 10,210 | 18,316 | 572 |
+| Python | 104,558 | 10,210 | 18,316 | 572 |
 | Meson | 19,297 | 2,178 | 4,991 | 1652 |
 | C | 8,189 | 626 | 1,522 | 966 |
 | Yaml | 6,085 | 52 | 653 | 102 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.13.0rc2` (2026-09-22)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 6,687 · **Forks**: 1,978 · **Open issues**: 6,721 · **Contributors**: 1,032
+- **Stars**: 6,687 · **Forks**: 1,978 · **Open issues**: 6,722 · **Contributors**: 1,032
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 7261 · **Open PRs**: 501 · **Closed issues**: 5016 · **Open issues**: 1705 · **Commits**: 18177
+- **Releases**: 193 · **Merged PRs**: 7262 · **Open PRs**: 500 · **Closed issues**: 5017 · **Open issues**: 1705 · **Commits**: 18178
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 19 | 21 | 7 | 11 | 28 |
-| last60d | 2026-10-08 | 2 | 69 | 38 | 21 | 21 | 126 |
-| 90d | 2026-09-08 | 3 | 101 | 40 | 30 | 25 | 189 |
-| last180d | 2026-06-10 | 8 | 211 | 58 | 73 | 74 | 575 |
-| 360d | 2025-12-12 | 15 | 472 | 84 | 180 | 150 | 1391 |
-| last720d | 2024-12-17 | 37 | 1048 | 156 | 525 | 325 | 2990 |
+| 30d | 2026-11-08 | 2 | 19 | 20 | 8 | 11 | 29 |
+| last60d | 2026-10-09 | 2 | 69 | 36 | 21 | 21 | 127 |
+| 90d | 2026-09-09 | 3 | 99 | 39 | 30 | 25 | 190 |
+| last180d | 2026-06-11 | 8 | 210 | 57 | 73 | 74 | 576 |
+| 360d | 2025-12-13 | 15 | 471 | 83 | 181 | 149 | 1392 |
+| last720d | 2024-12-18 | 37 | 1048 | 155 | 526 | 325 | 2991 |
 
 ## Release assets
 
@@ -75,25 +75,6 @@ Lowest-scoring checks:
 | [meson-reference.3](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-reference.3) | 376.7 KiB | `other` |
 | [reference_manual.json](https://github.com/mesonbuild/meson/releases/download/1.12.1/reference_manual.json) | 607.5 KiB | `other` |
 
-## Distribution status
-
-Reported by **356** distros on [repology.org](https://repology.org/project/meson). **87** are ✅ on the latest upstream release, **173** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.12.1` | ✅ latest |
-| Debian 14 | `1.12.1` | ✅ latest |
-| Debian 13 | `1.7.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.10.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.3.2` | ⚠️ outdated |
-| Arch | `1.12.1` | ✅ latest |
-| Homebrew | `1.12.1` | ✅ latest |
-| Fedora rawhide | `1.12.1` | ✅ latest |
-| Nix unstable | `1.12.1` | ✅ latest |
-| Void | `1.12.0` | ⚠️ outdated |
-| Alpine edge | `1.12.1` | ✅ latest |
-| openSUSE Tumbleweed | `1.12.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `meson` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +84,4 @@ Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:34:28Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:37:02Z._
