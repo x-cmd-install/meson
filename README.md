@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.13.0rc2` (2026-09-22)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-11
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 6,687 · **Forks**: 1,979 · **Open issues**: 6,727 · **Contributors**: 1,032
+- **Stars**: 6,687 · **Forks**: 1,980 · **Open issues**: 6,727 · **Contributors**: 1,032
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 7262 · **Open PRs**: 504 · **Closed issues**: 5019 · **Open issues**: 1708 · **Commits**: 18178
+- **Releases**: 193 · **Merged PRs**: 7264 · **Open PRs**: 507 · **Closed issues**: 5019 · **Open issues**: 1708 · **Commits**: 18180
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 19 | 23 | 9 | 13 | 29 |
-| last60d | 2026-10-11 | 2 | 69 | 41 | 23 | 24 | 127 |
-| 90d | 2026-09-11 | 3 | 95 | 43 | 31 | 27 | 190 |
-| last180d | 2026-06-13 | 8 | 209 | 62 | 74 | 75 | 576 |
-| 360d | 2025-12-15 | 15 | 471 | 86 | 183 | 149 | 1392 |
-| last720d | 2024-12-20 | 37 | 1042 | 158 | 526 | 327 | 2975 |
+| 30d | 2026-11-11 | 2 | 21 | 26 | 8 | 13 | 31 |
+| last60d | 2026-10-12 | 2 | 70 | 44 | 23 | 24 | 129 |
+| 90d | 2026-09-12 | 3 | 95 | 46 | 30 | 27 | 192 |
+| last180d | 2026-06-14 | 8 | 211 | 65 | 74 | 75 | 578 |
+| 360d | 2025-12-16 | 15 | 471 | 89 | 183 | 149 | 1394 |
+| last720d | 2024-12-21 | 37 | 1043 | 161 | 524 | 327 | 2972 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:02:57Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:14:56Z._
