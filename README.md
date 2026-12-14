@@ -14,11 +14,11 @@ x install meson
 
 ## Code insight
 
-Total: **155,206** lines of code across **3702** files in the top 5 languages.
+Total: **155,217** lines of code across **3702** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 104,558 | 10,210 | 18,316 | 572 |
+| Python | 104,569 | 10,215 | 18,319 | 572 |
 | Meson | 19,297 | 2,178 | 4,991 | 1652 |
 | C | 8,189 | 626 | 1,522 | 966 |
 | Yaml | 6,085 | 52 | 653 | 102 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.13.0rc2` (2026-09-22)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 6,691 · **Forks**: 1,978 · **Open issues**: 6,727 · **Contributors**: 1,032
+- **Stars**: 6,693 · **Forks**: 1,978 · **Open issues**: 6,727 · **Contributors**: 1,032
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 7264 · **Open PRs**: 509 · **Closed issues**: 5019 · **Open issues**: 1708 · **Commits**: 18180
+- **Releases**: 193 · **Merged PRs**: 7266 · **Open PRs**: 507 · **Closed issues**: 5020 · **Open issues**: 1707 · **Commits**: 18183
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 19 | 27 | 8 | 13 | 24 |
-| last60d | 2026-10-14 | 2 | 64 | 46 | 23 | 24 | 110 |
-| 90d | 2026-09-14 | 3 | 95 | 48 | 30 | 27 | 176 |
-| last180d | 2026-06-16 | 8 | 209 | 67 | 74 | 75 | 558 |
-| 360d | 2025-12-18 | 15 | 464 | 91 | 180 | 149 | 1362 |
-| last720d | 2024-12-23 | 37 | 1043 | 162 | 523 | 325 | 2972 |
+| 30d | 2026-11-14 | 2 | 21 | 25 | 9 | 12 | 27 |
+| last60d | 2026-10-15 | 2 | 66 | 44 | 23 | 23 | 113 |
+| 90d | 2026-09-15 | 3 | 96 | 46 | 31 | 26 | 179 |
+| last180d | 2026-06-17 | 8 | 210 | 65 | 75 | 74 | 561 |
+| 360d | 2025-12-19 | 15 | 459 | 89 | 180 | 148 | 1365 |
+| last720d | 2024-12-24 | 37 | 1044 | 159 | 524 | 324 | 2975 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:12:50Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:21:00Z._
