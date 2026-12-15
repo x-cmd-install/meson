@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,693 · **Forks**: 1,978 · **Open issues**: 6,727 · **Contributors**: 1,032
+- **Stars**: 6,695 · **Forks**: 1,979 · **Open issues**: 6,728 · **Contributors**: 1,032
 
 ## Totals (cumulative)
 
-- **Releases**: 193 · **Merged PRs**: 7266 · **Open PRs**: 507 · **Closed issues**: 5020 · **Open issues**: 1707 · **Commits**: 18183
+- **Releases**: 193 · **Merged PRs**: 7266 · **Open PRs**: 507 · **Closed issues**: 5020 · **Open issues**: 1708 · **Commits**: 18183
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 21 | 25 | 9 | 12 | 27 |
-| last60d | 2026-10-15 | 2 | 66 | 44 | 23 | 23 | 113 |
-| 90d | 2026-09-15 | 3 | 96 | 46 | 31 | 26 | 179 |
-| last180d | 2026-06-17 | 8 | 210 | 65 | 75 | 74 | 561 |
-| 360d | 2025-12-19 | 15 | 459 | 89 | 180 | 148 | 1365 |
-| last720d | 2024-12-24 | 37 | 1044 | 159 | 524 | 324 | 2975 |
+| 30d | 2026-11-15 | 2 | 20 | 24 | 9 | 12 | 27 |
+| last60d | 2026-10-16 | 2 | 66 | 44 | 22 | 24 | 113 |
+| 90d | 2026-09-16 | 3 | 95 | 46 | 31 | 27 | 179 |
+| last180d | 2026-06-18 | 8 | 210 | 65 | 75 | 75 | 561 |
+| 360d | 2025-12-20 | 15 | 459 | 89 | 180 | 149 | 1365 |
+| last720d | 2024-12-25 | 37 | 1043 | 159 | 524 | 325 | 2975 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:21:00Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:37:10Z._
