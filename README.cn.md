@@ -42,38 +42,37 @@ x install meson
 
 ## 发布
 
-- **最新版本**: `1.13.0rc3` (2026-09-22)
-- **最近提交**: 2026-12-17
-- **Release 含资产**: 5 个
+- **最新版本**: `1.13.0` (2026-12-20)
+- **最近提交**: 2026-12-21
+- **Release 含资产**: 4 个
 
 ## 流行度
 
-- **Star**: 6,695 · **Fork**: 1,985 · **开放 issue**: 6,731 · **贡献者**: 1,032
+- **Star**: 6,696 · **Fork**: 1,985 · **开放 issue**: 6,731 · **贡献者**: 1,032
 
 ## 累计统计
 
-- **发布数**: 194 · **已合并 PR**: 7268 · **开放 PR**: 508 · **已关闭 issue**: 5020 · **开放 issue**: 1711 · **提交数**: 18188
+- **发布数**: 195 · **已合并 PR**: 7269 · **开放 PR**: 508 · **已关闭 issue**: 5020 · **开放 issue**: 1711 · **提交数**: 18192
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 18 | 25 | 9 | 15 | 21 |
-| last60d | 2026-10-21 | 3 | 50 | 46 | 19 | 23 | 72 |
-| 90d | 2026-09-21 | 4 | 92 | 49 | 31 | 29 | 165 |
-| last180d | 2026-06-23 | 9 | 202 | 67 | 72 | 72 | 539 |
-| 360d | 2025-12-25 | 16 | 458 | 92 | 178 | 148 | 1364 |
-| last720d | 2024-12-30 | 38 | 1044 | 162 | 521 | 323 | 2977 |
+| 30d | 2026-11-21 | 4 | 19 | 24 | 8 | 14 | 25 |
+| last60d | 2026-10-22 | 4 | 50 | 45 | 18 | 23 | 76 |
+| 90d | 2026-09-22 | 5 | 92 | 49 | 29 | 29 | 169 |
+| last180d | 2026-06-24 | 10 | 203 | 67 | 72 | 71 | 543 |
+| 360d | 2025-12-26 | 17 | 457 | 92 | 177 | 148 | 1368 |
+| last720d | 2024-12-31 | 39 | 1044 | 162 | 520 | 323 | 2976 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [meson-1.12.1-64.msi](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-1.12.1-64.msi) | 14.9 MiB | `other` |
-| [meson-1.12.1.tar.gz](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-1.12.1.tar.gz) | 2.4 MiB | `native/unknown` |
-| [meson-1.12.1.tar.gz.asc](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-1.12.1.tar.gz.asc) | 833 B | `other` |
-| [meson-reference.3](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-reference.3) | 376.7 KiB | `other` |
-| [reference_manual.json](https://github.com/mesonbuild/meson/releases/download/1.12.1/reference_manual.json) | 607.5 KiB | `other` |
+| [meson-1.13.0.tar.gz](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz) | 2.5 MiB | `native/unknown` |
+| [meson-1.13.0.tar.gz.asc](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz.asc) | 833 B | `other` |
+| [meson-reference.3](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-reference.3) | 383.1 KiB | `other` |
+| [reference_manual.json](https://github.com/mesonbuild/meson/releases/download/1.13.0/reference_manual.json) | 615.8 KiB | `other` |
 
 ## 改进这些数据
 
@@ -84,4 +83,4 @@ meson 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T06:02:07Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:56:21Z._

@@ -42,38 +42,37 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `1.13.0rc3` (2026-09-22)
-- **Last commit**: 2026-12-17
-- **Assets in release**: 5
+- **Latest**: `1.13.0` (2026-12-20)
+- **Last commit**: 2026-12-21
+- **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 6,695 · **Forks**: 1,985 · **Open issues**: 6,731 · **Contributors**: 1,032
+- **Stars**: 6,696 · **Forks**: 1,985 · **Open issues**: 6,731 · **Contributors**: 1,032
 
 ## Totals (cumulative)
 
-- **Releases**: 194 · **Merged PRs**: 7268 · **Open PRs**: 508 · **Closed issues**: 5020 · **Open issues**: 1711 · **Commits**: 18188
+- **Releases**: 195 · **Merged PRs**: 7269 · **Open PRs**: 508 · **Closed issues**: 5020 · **Open issues**: 1711 · **Commits**: 18192
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 18 | 25 | 9 | 15 | 21 |
-| last60d | 2026-10-21 | 3 | 50 | 46 | 19 | 23 | 72 |
-| 90d | 2026-09-21 | 4 | 92 | 49 | 31 | 29 | 165 |
-| last180d | 2026-06-23 | 9 | 202 | 67 | 72 | 72 | 539 |
-| 360d | 2025-12-25 | 16 | 458 | 92 | 178 | 148 | 1364 |
-| last720d | 2024-12-30 | 38 | 1044 | 162 | 521 | 323 | 2977 |
+| 30d | 2026-11-21 | 4 | 19 | 24 | 8 | 14 | 25 |
+| last60d | 2026-10-22 | 4 | 50 | 45 | 18 | 23 | 76 |
+| 90d | 2026-09-22 | 5 | 92 | 49 | 29 | 29 | 169 |
+| last180d | 2026-06-24 | 10 | 203 | 67 | 72 | 71 | 543 |
+| 360d | 2025-12-26 | 17 | 457 | 92 | 177 | 148 | 1368 |
+| last720d | 2024-12-31 | 39 | 1044 | 162 | 520 | 323 | 2976 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [meson-1.12.1-64.msi](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-1.12.1-64.msi) | 14.9 MiB | `other` |
-| [meson-1.12.1.tar.gz](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-1.12.1.tar.gz) | 2.4 MiB | `native/unknown` |
-| [meson-1.12.1.tar.gz.asc](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-1.12.1.tar.gz.asc) | 833 B | `other` |
-| [meson-reference.3](https://github.com/mesonbuild/meson/releases/download/1.12.1/meson-reference.3) | 376.7 KiB | `other` |
-| [reference_manual.json](https://github.com/mesonbuild/meson/releases/download/1.12.1/reference_manual.json) | 607.5 KiB | `other` |
+| [meson-1.13.0.tar.gz](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz) | 2.5 MiB | `native/unknown` |
+| [meson-1.13.0.tar.gz.asc](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz.asc) | 833 B | `other` |
+| [meson-reference.3](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-reference.3) | 383.1 KiB | `other` |
+| [reference_manual.json](https://github.com/mesonbuild/meson/releases/download/1.13.0/reference_manual.json) | 615.8 KiB | `other` |
 
 ## Improve this data
 
@@ -84,4 +83,4 @@ Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:02:05Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:56:18Z._
