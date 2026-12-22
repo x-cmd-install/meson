@@ -14,11 +14,11 @@ x install meson
 
 ## Code insight
 
-Total: **155,221** lines of code across **3702** files in the top 5 languages.
+Total: **155,217** lines of code across **3702** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 104,571 | 10,218 | 18,320 | 572 |
+| Python | 104,567 | 10,240 | 18,318 | 572 |
 | Meson | 19,297 | 2,178 | 4,991 | 1652 |
 | C | 8,189 | 626 | 1,522 | 966 |
 | Yaml | 6,085 | 52 | 653 | 102 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,696 · **Forks**: 1,985 · **Open issues**: 6,731 · **Contributors**: 1,032
+- **Stars**: 6,697 · **Forks**: 1,985 · **Open issues**: 6,732 · **Contributors**: 1,032
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 7269 · **Open PRs**: 508 · **Closed issues**: 5020 · **Open issues**: 1711 · **Commits**: 18192
+- **Releases**: 195 · **Merged PRs**: 7270 · **Open PRs**: 509 · **Closed issues**: 5020 · **Open issues**: 1712 · **Commits**: 18193
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 4 | 19 | 24 | 8 | 14 | 25 |
-| last60d | 2026-10-22 | 4 | 50 | 45 | 18 | 23 | 76 |
-| 90d | 2026-09-22 | 5 | 92 | 49 | 29 | 29 | 169 |
-| last180d | 2026-06-24 | 10 | 203 | 67 | 72 | 71 | 543 |
-| 360d | 2025-12-26 | 17 | 457 | 92 | 177 | 148 | 1368 |
-| last720d | 2024-12-31 | 39 | 1044 | 162 | 520 | 323 | 2976 |
+| 30d | 2026-11-22 | 4 | 20 | 25 | 8 | 15 | 26 |
+| last60d | 2026-10-23 | 4 | 47 | 45 | 17 | 24 | 77 |
+| 90d | 2026-09-23 | 4 | 93 | 50 | 29 | 30 | 170 |
+| last180d | 2026-06-25 | 10 | 204 | 68 | 72 | 71 | 544 |
+| 360d | 2025-12-27 | 17 | 458 | 93 | 177 | 149 | 1369 |
+| last720d | 2025-01-01 | 39 | 1045 | 163 | 519 | 324 | 2976 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:56:18Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:34:55Z._
