@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2609310,
       "digest": "sha256:9c689a80a73bd51d98868f463f3554a64e4def838a609c2bfd223f048b0c2d02",
-      "download_count": 255,
+      "download_count": 565,
       "created_at": "2026-12-20T21:54:39Z",
       "updated_at": "2026-12-20T21:54:42Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 833,
       "digest": "sha256:5b69a2ae4917854439226c51a571fd9a009e1df9a8a12fccc824c05bf5868155",
-      "download_count": 39,
+      "download_count": 61,
       "created_at": "2026-12-20T21:54:42Z",
       "updated_at": "2026-12-20T21:54:42Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz.asc"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 392268,
       "digest": "sha256:35ddeb5d23abc3785f0fe1ae65ba466274dce357b011160d1f894a7c4a2cf7a8",
-      "download_count": 110,
+      "download_count": 148,
       "created_at": "2026-12-20T22:01:52Z",
       "updated_at": "2026-12-20T22:01:53Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-reference.3"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 630616,
       "digest": "sha256:49adf60ff0b77bed0eb97239a83d158d90a5d9b102ac2aaf9bed356b94eef409",
-      "download_count": 4,
+      "download_count": 11,
       "created_at": "2026-12-20T22:01:51Z",
       "updated_at": "2026-12-20T22:01:51Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.0/reference_manual.json"
@@ -186,11 +186,11 @@
   "body": "",
   "reactions": {
     "url": "https://api.github.com/repos/mesonbuild/meson/releases/490441694/reactions",
-    "total_count": 2,
+    "total_count": 3,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
-    "hooray": 1,
+    "hooray": 2,
     "confused": 0,
     "heart": 0,
     "rocket": 1,
