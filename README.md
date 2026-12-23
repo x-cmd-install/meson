@@ -14,11 +14,11 @@ x install meson
 
 ## Code insight
 
-Total: **155,217** lines of code across **3702** files in the top 5 languages.
+Total: **155,196** lines of code across **3702** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 104,567 | 10,240 | 18,318 | 572 |
+| Python | 104,546 | 10,240 | 18,317 | 572 |
 | Meson | 19,297 | 2,178 | 4,991 | 1652 |
 | C | 8,189 | 626 | 1,522 | 966 |
 | Yaml | 6,085 | 52 | 653 | 102 |
@@ -42,37 +42,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `1.13.0` (2026-12-20)
-- **Last commit**: 2026-12-21
-- **Assets in release**: 4
+- **Latest**: `1.13.1` (2026-12-22)
+- **Last commit**: 2026-12-22
+- **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 6,697 · **Forks**: 1,985 · **Open issues**: 6,732 · **Contributors**: 1,032
+- **Stars**: 6,699 · **Forks**: 1,988 · **Open issues**: 6,734 · **Contributors**: 1,032
 
 ## Totals (cumulative)
 
-- **Releases**: 195 · **Merged PRs**: 7270 · **Open PRs**: 509 · **Closed issues**: 5020 · **Open issues**: 1712 · **Commits**: 18193
+- **Releases**: 196 · **Merged PRs**: 7271 · **Open PRs**: 509 · **Closed issues**: 5020 · **Open issues**: 1714 · **Commits**: 18194
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 4 | 20 | 25 | 8 | 15 | 26 |
-| last60d | 2026-10-23 | 4 | 47 | 45 | 17 | 24 | 77 |
-| 90d | 2026-09-23 | 4 | 93 | 50 | 29 | 30 | 170 |
-| last180d | 2026-06-25 | 10 | 204 | 68 | 72 | 71 | 544 |
-| 360d | 2025-12-27 | 17 | 458 | 93 | 177 | 149 | 1369 |
-| last720d | 2025-01-01 | 39 | 1045 | 163 | 519 | 324 | 2976 |
+| 30d | 2026-11-23 | 5 | 18 | 25 | 9 | 16 | 27 |
+| last60d | 2026-10-24 | 5 | 46 | 44 | 18 | 25 | 78 |
+| 90d | 2026-09-24 | 5 | 93 | 50 | 27 | 31 | 171 |
+| last180d | 2026-06-26 | 11 | 203 | 67 | 71 | 73 | 545 |
+| 360d | 2025-12-28 | 18 | 459 | 93 | 177 | 150 | 1370 |
+| last720d | 2025-01-02 | 40 | 1046 | 163 | 516 | 325 | 2977 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [meson-1.13.0.tar.gz](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz) | 2.5 MiB | `native/unknown` |
-| [meson-1.13.0.tar.gz.asc](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-1.13.0.tar.gz.asc) | 833 B | `other` |
-| [meson-reference.3](https://github.com/mesonbuild/meson/releases/download/1.13.0/meson-reference.3) | 383.1 KiB | `other` |
-| [reference_manual.json](https://github.com/mesonbuild/meson/releases/download/1.13.0/reference_manual.json) | 615.8 KiB | `other` |
+| [meson-1.13.1-py3-none-any.whl](https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1-py3-none-any.whl) | 1.1 MiB | `other` |
+| [meson-1.13.1-py3-none-any.whl.asc](https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1-py3-none-any.whl.asc) | 1000 B | `other` |
+| [meson-1.13.1.tar.gz](https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1.tar.gz) | 5.2 MiB | `native/unknown` |
+| [meson-1.13.1.tar.gz.asc](https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1.tar.gz.asc) | 1000 B | `other` |
+| [meson-reference.3](https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-reference.3) | 383.1 KiB | `other` |
+| [meson.pyz](https://github.com/mesonbuild/meson/releases/download/1.13.1/meson.pyz) | 10.6 MiB | `other` |
+| [meson.pyz.asc](https://github.com/mesonbuild/meson/releases/download/1.13.1/meson.pyz.asc) | 1000 B | `other` |
+| [reference_manual.json](https://github.com/mesonbuild/meson/releases/download/1.13.1/reference_manual.json) | 615.8 KiB | `other` |
 
 ## Improve this data
 
@@ -83,4 +87,4 @@ Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:34:55Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:58:34Z._
