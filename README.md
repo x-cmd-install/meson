@@ -14,7 +14,7 @@ x install meson
 
 ## Code insight
 
-Total: **155,231** lines of code across **3703** files in the top 5 languages.
+Total: **155,232** lines of code across **3703** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `1.13.1` (2026-12-22)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-27
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 6,703 · **Forks**: 1,993 · **Open issues**: 6,741 · **Contributors**: 1,032
+- **Stars**: 6,705 · **Forks**: 1,995 · **Open issues**: 6,744 · **Contributors**: 1,033
 
 ## Totals (cumulative)
 
-- **Releases**: 196 · **Merged PRs**: 7277 · **Open PRs**: 514 · **Closed issues**: 5023 · **Open issues**: 1718 · **Commits**: 18205
+- **Releases**: 196 · **Merged PRs**: 7278 · **Open PRs**: 513 · **Closed issues**: 5024 · **Open issues**: 1720 · **Commits**: 18207
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 19 | 31 | 6 | 22 | 23 |
-| last60d | 2026-10-28 | 5 | 45 | 46 | 16 | 29 | 70 |
-| 90d | 2026-09-28 | 5 | 98 | 55 | 27 | 38 | 165 |
-| last180d | 2026-06-30 | 11 | 206 | 72 | 71 | 80 | 542 |
-| 360d | 2026-01-01 | 18 | 462 | 97 | 176 | 156 | 1366 |
-| last720d | 2025-01-06 | 40 | 1047 | 167 | 513 | 330 | 2988 |
+| 30d | 2026-11-28 | 4 | 19 | 30 | 7 | 24 | 25 |
+| last60d | 2026-10-29 | 5 | 45 | 46 | 17 | 31 | 72 |
+| 90d | 2026-09-29 | 5 | 97 | 54 | 28 | 40 | 167 |
+| last180d | 2026-07-01 | 11 | 206 | 72 | 71 | 81 | 544 |
+| 360d | 2026-01-02 | 18 | 462 | 96 | 176 | 158 | 1368 |
+| last720d | 2025-01-07 | 40 | 1044 | 166 | 513 | 331 | 2987 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for meson lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:54:41Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:52:48Z._
