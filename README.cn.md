@@ -14,11 +14,11 @@ x install meson
 
 ## 代码洞察
 
-合计: **155,232** 行代码（覆盖前 5 种语言、共 **3703** 个文件）。
+合计: **155,244** 行代码（覆盖前 5 种语言、共 **3704** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 104,562 | 10,242 | 18,326 | 572 |
+| Python | 104,574 | 10,242 | 18,332 | 573 |
 | Meson | 19,306 | 2,179 | 4,993 | 1653 |
 | C | 8,189 | 626 | 1,522 | 966 |
 | Yaml | 6,085 | 52 | 653 | 102 |
@@ -43,27 +43,27 @@ x install meson
 ## 发布
 
 - **最新版本**: `1.13.1` (2026-12-22)
-- **最近提交**: 2026-12-28
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 6,705 · **Fork**: 1,995 · **开放 issue**: 6,747 · **贡献者**: 1,033
+- **Star**: 6,705 · **Fork**: 1,997 · **开放 issue**: 6,747 · **贡献者**: 1,033
 
 ## 累计统计
 
-- **发布数**: 196 · **已合并 PR**: 7280 · **开放 PR**: 513 · **已关闭 issue**: 5027 · **开放 issue**: 1720 · **提交数**: 18210
+- **发布数**: 196 · **已合并 PR**: 7282 · **开放 PR**: 513 · **已关闭 issue**: 5028 · **开放 issue**: 1719 · **提交数**: 18213
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 4 | 21 | 29 | 9 | 25 | 28 |
-| last60d | 2026-10-30 | 5 | 45 | 46 | 19 | 32 | 75 |
-| 90d | 2026-09-30 | 5 | 99 | 54 | 30 | 41 | 170 |
-| last180d | 2026-07-02 | 11 | 207 | 72 | 72 | 82 | 547 |
-| 360d | 2026-01-03 | 18 | 463 | 96 | 177 | 159 | 1371 |
-| last720d | 2025-01-08 | 40 | 1037 | 166 | 514 | 332 | 2980 |
+| 30d | 2026-11-30 | 4 | 18 | 31 | 9 | 23 | 28 |
+| last60d | 2026-10-31 | 5 | 45 | 48 | 17 | 31 | 76 |
+| 90d | 2026-10-01 | 5 | 95 | 56 | 30 | 41 | 173 |
+| last180d | 2026-07-03 | 11 | 209 | 73 | 71 | 81 | 550 |
+| 360d | 2026-01-04 | 18 | 464 | 97 | 177 | 159 | 1374 |
+| last720d | 2025-01-09 | 40 | 1036 | 166 | 514 | 330 | 2945 |
 
 ## Release 资产
 
@@ -78,25 +78,6 @@ x install meson
 | [meson.pyz.asc](https://github.com/mesonbuild/meson/releases/download/1.13.1/meson.pyz.asc) | 1000 B | `other` |
 | [reference_manual.json](https://github.com/mesonbuild/meson/releases/download/1.13.1/reference_manual.json) | 615.8 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/meson) 上共有 **355** 个发行版报告此项目。**40** 个 ✅ 已是最新上游版本，**219** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.12.1` | 🪦 legacy |
-| Debian 14 | `1.12.1` | ⚠️ outdated |
-| Debian 13 | `1.7.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.10.1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.3.2` | ⚠️ outdated |
-| Arch | `1.13.1` | ✅ latest |
-| Homebrew | `1.13.1` | ✅ latest |
-| Fedora rawhide | `1.12.1` | ⚠️ outdated |
-| Nix unstable | `1.12.1` | ⚠️ outdated |
-| Void | `1.12.0` | ⚠️ outdated |
-| Alpine edge | `1.13.1` | ✅ latest |
-| openSUSE Tumbleweed | `1.12.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 meson 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `meson` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +87,4 @@ meson 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:16:04Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:42:31Z._
