@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1142749,
       "digest": "sha256:a00d772ab99f1388b360f9641563927261b27856f61d0f34e3efee791967acf7",
-      "download_count": 84,
+      "download_count": 94,
       "created_at": "2026-12-22T16:40:43Z",
       "updated_at": "2026-12-22T16:40:44Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1-py3-none-any.whl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5403918,
       "digest": "sha256:5d9174368bcbd90902a8283311ac28f8d8a4aca7e0a01a8da4d547917add3cf2",
-      "download_count": 3616,
+      "download_count": 3919,
       "created_at": "2026-12-22T16:40:44Z",
       "updated_at": "2026-12-22T16:40:46Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1000,
       "digest": "sha256:dcdf708d9ddd933eaec5683fc4643ba8566e3f44d77bb458ebeaa356f3f66796",
-      "download_count": 179,
+      "download_count": 189,
       "created_at": "2026-12-22T16:40:46Z",
       "updated_at": "2026-12-22T16:40:47Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-1.13.1.tar.gz.asc"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 392268,
       "digest": "sha256:893e69d4e8e9f277b380cf5cffc01904e1d65be15cc9c042b8f0aea9dc301cb3",
-      "download_count": 264,
+      "download_count": 268,
       "created_at": "2026-12-22T16:45:45Z",
       "updated_at": "2026-12-22T16:45:46Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.1/meson-reference.3"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 11149099,
       "digest": "sha256:732bf2282e1ac61a96ba36e539ea11bb3784b25839490e78741287e931964906",
-      "download_count": 223,
+      "download_count": 260,
       "created_at": "2026-12-22T16:40:47Z",
       "updated_at": "2026-12-22T16:40:50Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.1/meson.pyz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1000,
       "digest": "sha256:c8553d8d4cfbc0faafeaf15bb103badcfdc7af024257da7db909937a5ecbd4c0",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-12-22T16:40:50Z",
       "updated_at": "2026-12-22T16:40:50Z",
       "browser_download_url": "https://github.com/mesonbuild/meson/releases/download/1.13.1/meson.pyz.asc"
